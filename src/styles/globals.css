@@ -1,0 +1,364 @@
+@custom-variant dark (&:is(.dark *));
+@custom-variant light (&:is(.light *));
+@custom-variant pro (&:is(.pro *));
+@custom-variant glass (&:is(.glass *));
+@custom-variant material (&:is(.material *));
+
+:root {
+  --font-size: 16px;
+}
+
+.light {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --card: #ffffff;
+  --card-foreground: #0f172a;
+  --popover: #ffffff;
+  --popover-foreground: #0f172a;
+  --primary: #3b82f6;
+  --primary-foreground: #ffffff;
+  --secondary: #f1f5f9;
+  --secondary-foreground: #0f172a;
+  --muted: #f1f5f9;
+  --muted-foreground: #64748b;
+  --accent: #e0e7ff;
+  --accent-foreground: #0f172a;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: rgba(15, 23, 42, 0.1);
+  --input: transparent;
+  --input-background: #f1f5f9;
+  --switch-background: #cbd5e1;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #3b82f6;
+  --chart-1: #3b82f6;
+  --chart-2: #10b981;
+  --chart-3: #f59e0b;
+  --chart-4: #8b5cf6;
+  --chart-5: #ec4899;
+  --radius: 0.625rem;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #0f172a;
+  --sidebar-primary: #3b82f6;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f1f5f9;
+  --sidebar-accent-foreground: #0f172a;
+  --sidebar-border: rgba(15, 23, 42, 0.1);
+  --sidebar-ring: #3b82f6;
+}
+
+.dark {
+  --background: #0d1520;
+  --foreground: #e2e8f0;
+  --card: #192637;
+  --card-foreground: #e2e8f0;
+  --popover: #192637;
+  --popover-foreground: #e2e8f0;
+  --primary: #3b82f6;
+  --primary-foreground: #ffffff;
+  --secondary: #1e293b;
+  --secondary-foreground: #e2e8f0;
+  --muted: #1e293b;
+  --muted-foreground: #94a3b8;
+  --accent: #1e3a5f;
+  --accent-foreground: #e2e8f0;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: rgba(226, 232, 240, 0.1);
+  --input: transparent;
+  --input-background: #1e293b;
+  --switch-background: #334155;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #3b82f6;
+  --chart-1: #3b82f6;
+  --chart-2: #10b981;
+  --chart-3: #f59e0b;
+  --chart-4: #8b5cf6;
+  --chart-5: #ec4899;
+  --radius: 0.625rem;
+  --sidebar: #192637;
+  --sidebar-foreground: #e2e8f0;
+  --sidebar-primary: #3b82f6;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #1e293b;
+  --sidebar-accent-foreground: #e2e8f0;
+  --sidebar-border: rgba(226, 232, 240, 0.1);
+  --sidebar-ring: #3b82f6;
+}
+
+.pro {
+  --background: #0a0a0f;
+  --foreground: #f5f5f7;
+  --card: #1a1a24;
+  --card-foreground: #f5f5f7;
+  --popover: #1a1a24;
+  --popover-foreground: #f5f5f7;
+  --primary: #fbbf24;
+  --primary-foreground: #0a0a0f;
+  --secondary: #18181f;
+  --secondary-foreground: #f5f5f7;
+  --muted: #18181f;
+  --muted-foreground: #a1a1aa;
+  --accent: #2d2d3f;
+  --accent-foreground: #fbbf24;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: rgba(251, 191, 36, 0.15);
+  --input: transparent;
+  --input-background: #18181f;
+  --switch-background: #27272a;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #fbbf24;
+  --chart-1: #fbbf24;
+  --chart-2: #a78bfa;
+  --chart-3: #fb923c;
+  --chart-4: #f472b6;
+  --chart-5: #2dd4bf;
+  --radius: 0.625rem;
+  --sidebar: #1a1a24;
+  --sidebar-foreground: #f5f5f7;
+  --sidebar-primary: #fbbf24;
+  --sidebar-primary-foreground: #0a0a0f;
+  --sidebar-accent: #18181f;
+  --sidebar-accent-foreground: #f5f5f7;
+  --sidebar-border: rgba(251, 191, 36, 0.15);
+  --sidebar-ring: #fbbf24;
+}
+
+.glass {
+  --background: #0f1729;
+  --foreground: #e0f2fe;
+  --card: rgba(30, 41, 59, 0.6);
+  --card-foreground: #e0f2fe;
+  --popover: rgba(30, 41, 59, 0.85);
+  --popover-foreground: #e0f2fe;
+  --primary: #06b6d4;
+  --primary-foreground: #ffffff;
+  --secondary: rgba(51, 65, 85, 0.5);
+  --secondary-foreground: #e0f2fe;
+  --muted: rgba(51, 65, 85, 0.4);
+  --muted-foreground: #94a3b8;
+  --accent: rgba(14, 165, 233, 0.2);
+  --accent-foreground: #06b6d4;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: rgba(6, 182, 212, 0.2);
+  --input: transparent;
+  --input-background: rgba(30, 41, 59, 0.5);
+  --switch-background: rgba(51, 65, 85, 0.6);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #06b6d4;
+  --chart-1: #06b6d4;
+  --chart-2: #8b5cf6;
+  --chart-3: #ec4899;
+  --chart-4: #10b981;
+  --chart-5: #f59e0b;
+  --radius: 1rem;
+  --sidebar: rgba(30, 41, 59, 0.6);
+  --sidebar-foreground: #e0f2fe;
+  --sidebar-primary: #06b6d4;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: rgba(51, 65, 85, 0.5);
+  --sidebar-accent-foreground: #e0f2fe;
+  --sidebar-border: rgba(6, 182, 212, 0.2);
+  --sidebar-ring: #06b6d4;
+}
+
+.material {
+  --background: #121212;
+  --foreground: #e1e1e1;
+  --card: rgba(33, 33, 33, 0.9);
+  --card-foreground: #e1e1e1;
+  --popover: rgba(33, 33, 33, 0.95);
+  --popover-foreground: #e1e1e1;
+  --primary: #bb86fc;
+  --primary-foreground: #000000;
+  --secondary: rgba(48, 48, 48, 0.8);
+  --secondary-foreground: #e1e1e1;
+  --muted: rgba(48, 48, 48, 0.7);
+  --muted-foreground: #a1a1a1;
+  --accent: rgba(187, 134, 252, 0.15);
+  --accent-foreground: #bb86fc;
+  --destructive: #cf6679;
+  --destructive-foreground: #ffffff;
+  --border: rgba(187, 134, 252, 0.12);
+  --input: transparent;
+  --input-background: rgba(48, 48, 48, 0.7);
+  --switch-background: rgba(66, 66, 66, 0.8);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #bb86fc;
+  --chart-1: #bb86fc;
+  --chart-2: #03dac6;
+  --chart-3: #cf6679;
+  --chart-4: #ffd54f;
+  --chart-5: #81c784;
+  --radius: 0.25rem;
+  --sidebar: rgba(33, 33, 33, 0.9);
+  --sidebar-foreground: #e1e1e1;
+  --sidebar-primary: #bb86fc;
+  --sidebar-primary-foreground: #000000;
+  --sidebar-accent: rgba(48, 48, 48, 0.8);
+  --sidebar-accent-foreground: #e1e1e1;
+  --sidebar-border: rgba(187, 134, 252, 0.12);
+  --sidebar-ring: #bb86fc;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /* Glassmorphic theme background effects */
+  .glass body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+      radial-gradient(circle at 20% 30%, rgba(6, 182, 212, 0.15) 0%, transparent 50%),
+      radial-gradient(circle at 80% 70%, rgba(139, 92, 246, 0.15) 0%, transparent 50%),
+      radial-gradient(circle at 50% 50%, rgba(236, 72, 153, 0.1) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: -1;
+  }
+
+  .glass body::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(100px);
+    pointer-events: none;
+    z-index: -1;
+  }
+
+  /* Material theme background effects */
+  .material body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+      radial-gradient(circle at 10% 20%, rgba(187, 134, 252, 0.1) 0%, transparent 40%),
+      radial-gradient(circle at 90% 80%, rgba(3, 218, 198, 0.1) 0%, transparent 40%),
+      linear-gradient(135deg, rgba(187, 134, 252, 0.05) 0%, rgba(3, 218, 198, 0.05) 100%);
+    filter: blur(80px);
+    pointer-events: none;
+    z-index: -1;
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+
+    label {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
